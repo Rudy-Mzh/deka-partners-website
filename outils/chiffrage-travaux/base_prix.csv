@@ -676,3 +676,27 @@ Electricite,Electricite logement neuf complet (tableau+reseau+prises) au m2,m2,7
 Plomberie,Plomberie neuve complete logement (au m2 habitable),m2,50,80,110,Travaux.com/Usineadesign,Estimation marche - Construction neuve - installation complete fourniture+pose,,0
 Terrassement,Viabilisation raccordement eau/electricite/telecom terrain a batir,forfait,5000,9000,15000,Afedim/Prix-Pose/Celimo,Estimation marche - Construction neuve - hors assainissement collectif si deja en limite de propriete,,0
 Couvreur,Raccord de zinguerie autour d'un conduit de cheminee,u,450,600,850,Estimation marche (extrapole depuis devis reels similaires 600EUR),Estimation marche - libelle exact requis par le code,,0
+Couvreur,Refonte toiture complete (depose ancienne couverture+pose nouvelle couverture tuiles+ecran sous-toiture+faitage+gouttieres PVC) 154m2,forfait,24270.00,24270.00,24270.00,FARGEAS 230 2026,Devis reel toiture 154m2 (TTC/HT non precise sur devis),,0,2026-05-30
+Peinture,Depose revetements muraux + grattage colles + evacuation + lessivage,m2,11.50,11.50,11.50,HORIZON_RENOVATION 22102026-2 2026,Devis reel Le Jaures renovation,,0,2026-10-22
+Peinture,Reprise murs/cloisons ratissage enduit platre + toile renfort fissures,m2,16.45,16.45,16.45,HORIZON_RENOVATION 22102026-2 2026,Devis reel Le Jaures,,0,2026-10-22
+Peinture,Poncage + epoussetage preparation peinture murs/plafonds + impression,m2,7.50,7.50,7.50,HORIZON_RENOVATION 22102026-2 2026,Devis reel Le Jaures,,0,2026-10-22
+Peinture,Peinture finition plafonds 2 couches veloute,m2,14.50,14.50,14.50,HORIZON_RENOVATION 22102026-2 2026,Devis reel Le Jaures,,0,2026-10-22
+Peinture,Peinture finition murs 2 couches mat blanc,m2,14.50,14.50,14.50,HORIZON_RENOVATION 22102026-2 2026,Devis reel Le Jaures,,0,2026-10-22
+Peinture,Decapage/poncage ancienne peinture porte interieure + 2 couches finition,u,110,110,110,HORIZON_RENOVATION 22102026-2 2026,Devis reel Le Jaures,,0,2026-10-22
+Peinture,Traitement peinture radiateur (poncage+primaire+2 couches satinee resistante),u,140,140,140,HORIZON_RENOVATION 22102026-2 2026,Devis reel Le Jaures,,0,2026-10-22
+Facade,Echafaudage montage et demontage,forfait,950,950,950,HORIZON_RENOVATION 22102026-1 2026,Devis reel Le Jaures facade,,0,2026-10-22
+Facade,Nettoyage facade haute pression + traitement fissures et metal,m2,14.35,14.35,14.35,HORIZON_RENOVATION 22102026-1 2026,Devis reel Le Jaures,,0,2026-10-22
+Facade,Impression fixateur acrylique + 2 couches revetement impermeable faience/microfissures,m2,29.50,29.50,29.50,HORIZON_RENOVATION 22102026-1 2026,Devis reel Le Jaures,,0,2026-10-22
+Facade,Peinture sous-faces volige bois exterieure (poncage+souscouche+2 couches),ml,29.50,29.50,29.50,HORIZON_RENOVATION 22102026-1 2026,Devis reel Le Jaures,,0,2026-10-22
+Facade,Peinture elements metalliques exterieurs (structure veranda),forfait,900,900,900,HORIZON_RENOVATION 22102026-1 2026,Devis reel Le Jaures veranda,,0,2026-10-22
+Demolition,Depose cloisons briques + portes/batis + plinthes + placards + cheminee avec evacuation,forfait,5500,5500,5500,HORIZON_RENOVATION 22102026-3 2026,Devis reel Le Jaures,,0,2026-10-22
+Plaquiste,Plafond rampant BA13 entre poutres sur rails suspendus,m2,38.50,38.50,38.50,HORIZON_RENOVATION 22102026-3 2026,Devis reel Le Jaures etage,,0,2026-10-22
+Isolation,Isolant reflecteur alveolaire ep125mm R4.65 plafond rampant,m2,17.35,17.35,17.35,HORIZON_RENOVATION 22102026-3 2026,Devis reel Le Jaures,,0,2026-10-22
+Plaquiste,Plafond horizontal BA13 autoporte,m2,31.45,31.45,31.45,HORIZON_RENOVATION 22102026-3 2026,Devis reel Le Jaures cuisine,,0,2026-10-22
+Plaquiste,Doublage BA13 sur ossature metallique + laine minerale 45mm,m2,38.35,38.35,38.35,HORIZON_RENOVATION 22102026-3 2026,Devis reel Le Jaures,,0,2026-10-22
+Plaquiste,Bande a joint + baguettes renfort angles,m2,7.50,7.50,7.50,HORIZON_RENOVATION 22102026-3 2026,Devis reel Le Jaures,,0,2026-10-22
+Facade,Ravalement complet (anti-mousse+nettoyage+rebouchage+peinture 2 couches Zolpan) 2 facades+2 pignons+tours fenetres+muret,forfait,4800,4800,4800,FRANCIS_MULTISERVICE 44 2026,Devis reel 4 rue Jean-Jaures Aytre,,0,2026-10-20
+Electricite,Deplacement et main d'oeuvre diagnostic mise en securite electrique,forfait,330,330,330,GEFFARD_ELEC DEV00000197 2026,Devis reel mise en securite 2 maisons - prix susceptible d'evoluer selon recherches,,0,2026-04-08
+Architecture,Releve etat des lieux batiment avant PC (plans coupes facades env 600m2),forfait,2000,2000,2000,ARCHIXO ANDILLY-PROPO-PC 2026,Devis reel forfait EDL,,0,2026-05-21
+Architecture,Dossier permis de construire changement destination,forfait,4600,4600,4600,ARCHIXO ANDILLY-PROPO-PC 2026,Devis reel forfait PC,,0,2026-05-21
+Etudes,Forfait realisation de quatre estimatifs avant travaux,forfait,800,800,800,GUILLAUME_NOGUEIRA BRWE8653828DCE5-001316 2026,Devis reel OPUS HABITAT - categorie Etudes nouvelle a valider,,0,2026-01-29
