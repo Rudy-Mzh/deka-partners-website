@@ -540,6 +540,7 @@ function loadSign() {
   var keys = state.signatures ? acquirers().map(function (a) { return a.sign; }).filter(Boolean) : [];
   return Promise.all(keys.map(function (k) {
     if (signCache[k]) return null;
+    if (!PEOPLE[k].sign) return Promise.reject(new Error("signature"));
     return fetch(PEOPLE[k].sign).then(function (r) { if (!r.ok) throw new Error("signature"); return r.arrayBuffer(); }).then(function (buf) { signCache[k] = new Uint8Array(buf); });
   })).then(function () { return signCache; });
 }
